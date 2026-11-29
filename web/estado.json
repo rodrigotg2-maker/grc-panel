@@ -1,11 +1,11 @@
 {
-  "generado": "2026-11-29T09:48",
+  "generado": "2026-11-29T09:58",
   "proyecto": "GRC · Global Racers Cup (nombre de trabajo)",
   "meta": "Juego de carreras 3D vendible en itch.io, con el estándar visual de las 6 imágenes de concepto.",
   "avance_total": 79,
   "en_curso": {
     "titulo": "Sombra bajo los autos en Vulkan y gente en la parrilla",
-    "detalle": "Último avance del PC2 (09:45): 69b (tecnico, c4/c5): la sonda del suelo (SondaSuelo, selva y bosque) ya no dibuja los autos (cull_mask sin CAR_LAYER). Guardaba una foto vieja del auto que, al movers…",
+    "detalle": "Último avance del PC2 (09:48): 61o (c2): el cerro izquierdo de 200 deja de ser trapecio: la pared alta sube vertical desde la repisa hasta la cima. Causa (volcado de perfiles con GRC_MESA_DBG=1): al…",
     "equipo": "PC2",
     "desde": "2026-11-26T23:15"
   },
