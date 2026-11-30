@@ -1,11 +1,11 @@
 {
-  "generado": "2026-11-29T21:38",
+  "generado": "2026-11-29T21:47",
   "proyecto": "GRC · Global Racers Cup (nombre de trabajo)",
   "meta": "Juego de carreras 3D vendible en itch.io, con el estándar visual de las 6 imágenes de concepto.",
   "avance_total": 79,
   "en_curso": {
     "titulo": "Sombra bajo los autos en Vulkan y gente en la parrilla",
-    "detalle": "Último avance del PC2 (21:24): 89b (c2): volcan del eje mas cerca de c2: cono ancho de faldas largas (escala 1,25/0,62/1,25, no aguja), nieve desde 0,68 H con lenguas (snow_noise 520, se pega en pen…",
+    "detalle": "Último avance del PC2 (21:40): 89c (c2): volcan del eje simetrico tipo Fuji y con quebradas. _volcano(sym): sin segunda cumbre ni ladera estirada, perfil concavo (pow 1,9) con un crater chato chico…",
     "equipo": "PC2",
     "desde": "2026-11-26T23:15"
   },
